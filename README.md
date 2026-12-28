@@ -23,6 +23,3 @@ Date: 29 December 2026
 - Generative AI creates new content.
 - AI can sometimes generate incorrect information.
 
-## Question for Next Session
-
-How do large language models split text into tokens?
